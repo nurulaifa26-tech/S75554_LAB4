@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Module 4: JSP Development Menu</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <style>
+        ul { list-style-type: none; padding: 0; }
+        li { margin-bottom: 10px; }
+        .menu-link {
+            display: block;
+            padding: 15px;
+            background: #f8f9fa;
+            border-left: 5px solid #6f42c1;
+            text-decoration: none;
+            color: #333;
+            transition: 0.3s;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+        .menu-link:hover {
+            background: #6f42c1;
+            color: white;
+            transform: translateX(10px);
+        }
+        .section-title {
+            margin-top: 20px;
+            font-size: 1.2rem;
+            color: #555;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1 class="form-title" style="text-align: center;">Lab Module 4: JSP</h1>
+            <p style="text-align: center; color: #666;">Sila pilih tugasan yang ingin dijalankan:</p>
+
+            <h3 class="section-title">Lab Tasks</h3>
+            <ul>
+                <li><a href="customer.html" class="menu-link">Task 1: Customer Discount Calculator</a></li>
+                <li><a href="currencyConversion.html" class="menu-link">Task 2: Currency Converter (Declarations)</a></li>
+                <li><a href="jspParameter.jsp" class="menu-link">Task 3: JSP Include & Parameters</a></li>
+                <li><a href="forward.jsp" class="menu-link">Task 4: JSP Forward Action</a></li>
+                <li><a href="insuranceQuotation.jsp" class="menu-link">Task 5: Insurance Quotation System</a></li>
+            </ul>
+
+            <h3 class="section-title">Final Exercise</h3>
+            <ul>
+                <li><a href="bmiCalculator.jsp" class="menu-link" style="border-left-color: #28a745;">BMI Health Calculator Application</a></li>
+                <li><a href="healthInfo.jsp" class="menu-link" style="border-left-color: #17a2b8;">BMI Category Reference Table</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
